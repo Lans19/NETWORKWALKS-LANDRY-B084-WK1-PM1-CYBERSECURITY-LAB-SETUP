@@ -281,7 +281,7 @@ This project strengthened my practical skills in virtualisation, Linux networkin
 ## 👤 Author
 
 **Landry Kasapato Semilwo**  
-Junior Cybersecurity Engineer — Internship - Batch B084 NetworkWalks
+Cybersecurity Intern (Penetration Testing) — Internship - Batch B084 NetworkWalks
 
 - LinkedIn: https://www.linkedin.com/in/landry-semilwo-756904258
 
